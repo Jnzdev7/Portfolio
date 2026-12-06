@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080c0a">
+  <meta name="description" content="Portfólio de Carlos César — Desenvolvedor Full Stack.">
+  <title>Carlos.dev | Terminal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">▸</span> CARLOS<span class="brand-muted">.DEV</span></div>
+      <div class="topbar-right">
+        <span class="status-dot"></span>
+        <span>ONLINE</span>
+        <span class="topbar-divider">|</span>
+        <span id="clock">--:--:--</span>
+      </div>
+    </header>
+
+    <section class="terminal-window" aria-label="Terminal interativo do portfólio">
+      <div class="window-bar">
+        <div class="window-controls" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="window-title">carlos@portfolio: ~</div>
+        <div class="window-label">bash — interactive portfolio</div>
+      </div>
+
+      <div class="terminal-content" id="terminal" role="log" aria-live="polite" aria-relevant="additions">
+        <div class="welcome">
+          <pre class="ascii" aria-label="Carlos.dev">   ____           __
+  / ___/____ _____/ /___  _____
+ / /__/ __ `/ __  / __ \/ ___/
+/ /__/ /_/ / /_/ / /_/ (__  )
+\___/\__,_/\__,_/\____/____/</pre>
+          <div class="welcome-copy">
+            <p class="green">Bem-vindo ao meu portfólio interativo.</p>
+            <p>Eu sou <strong>Carlos César</strong>, desenvolvedor Full Stack.</p>
+            <p class="muted">Explore meus conhecimentos, projetos e trajetória usando comandos.</p>
+            <p class="hint">Digite <button type="button" class="command-example" data-cmd="help">help</button> ou clique nos comandos abaixo.</p>
+          </div>
+        </div>
+        <div id="output"></div>
+        <form class="input-line" id="command-form" autocomplete="off">
+          <label class="prompt" for="command-input"><span class="prompt-user">carlos</span><span class="prompt-at">@</span><span class="prompt-host">portfolio</span><span class="prompt-path">:~</span><span class="prompt-symbol">$</span></label>
+          <input id="command-input" name="command" type="text" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Digite um comando" autofocus>
+        </form>
+      </div>
+
+      <nav class="quick-bar" id="quick-bar" aria-label="Atalhos de comandos"></nav>
+
+      <footer class="terminal-footer">
+        <span><span class="footer-dot"></span> terminal pronto</span>
+        <span class="footer-keys">ENTER executar <b>·</b> TAB completar <b>·</b> ↑↓ histórico <b>·</b> CTRL+L limpar</span>
+      </footer>
+    </section>
+
+    <footer class="page-footer">
+      <span>© <span id="year"></span> Carlos César</span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
