@@ -220,7 +220,7 @@ function showEducation() {
     <div class="section-title">FORMAÇÃO ACADÊMICA</div>
 
     ${createResponseSection("01. CIÊNCIA DA COMPUTAÇÃO", `
-      <p>Centro Universitário Tiradentes — UNIT</p>
+      <p>Universidade Tiradentes — UNIT</p>
       <div class="meta-line"><span class="status-badge">Formação atual</span></div>
     `)}
 
